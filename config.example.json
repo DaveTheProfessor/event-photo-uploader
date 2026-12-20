@@ -1,0 +1,15 @@
+{
+  "watch_folder": "./incoming",
+  "state_folder": "./private-state",
+  "endpoint": "https://example.invalid/upload.php",
+  "event": "demo-event",
+  "token_env": "EVENT_PHOTO_UPLOAD_TOKEN",
+  "long_edge": 1200,
+  "max_bytes": 200000,
+  "quality": 80,
+  "settle_seconds": 10,
+  "capture_delay_seconds": 1200,
+  "poll_seconds": 5,
+  "recursive": false,
+  "include_existing": false
+}

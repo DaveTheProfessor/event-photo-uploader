@@ -1,0 +1,12 @@
+config.json
+config.php
+.env*
+private-state/
+incoming/
+*.sqlite*
+*.log
+__pycache__/
+.venv/
+*.jpg
+*.jpeg
+*.png
